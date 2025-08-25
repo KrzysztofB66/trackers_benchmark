@@ -24,7 +24,7 @@ def process_json_files(input_dir, output_dir):
                     w = x2 - x1
                     h = y2 - y1
                     conf = 1
-                    line = f"{frame_id},{track_id},{x1},{y1},{w},{h},{conf},1\n"
+                    line = f"{frame_id},{track_id},{x1},{y1},{w},{h},{conf},1,1\n"
                     f_out.write(line)
 
 if __name__ == "__main__":
