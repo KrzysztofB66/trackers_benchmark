@@ -25,15 +25,14 @@ def process_json_files(input_folder, output_folder):
                         x1, y1, x2, y2 = det["bbox"]
                         width = x2 - x1
                         height = y2 - y1
-                        conf = 1  # All GT are active
-                        x, y, z = -1, -1, -1  # Not relevant for 2D
-                        line = f"{frame_id},{track_id},{x1},{y1},{width},{height},{conf},{x},{y},{z}\n"
+                        conf = 1
+                        line = f"{frame_id},{track_id},{x1},{y1},{width},{height},{conf},1,1\n"
                         f_out.write(line)
 
     print("Conversion finished.")
 
-in_folder = ("C:/Users/admin/Downloads/dense_annotations_v1/dense_annotations/S1/C1")
-out_folder = "C:/Users/admin/Desktop/output_mot_format"
+in_folder = "/home/user/Downloads/dense_annotations/S1/C1"
+out_folder = "/home/user/Desktop/Mot_dense_anno_txt"
 process_json_files(in_folder, out_folder)
 
 
